@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources tools:keep="@string/firebase_database_url,@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_web_client_id" xmlns:tools="http://schemas.android.com/tools">
+  <string name="firebase_database_url" translatable="false">https://fitex-farmers-market-default-rtdb.firebaseio.com</string>
+  <string name="gcm_defaultSenderId" translatable="false">64257175169</string>
+  <string name="google_storage_bucket" translatable="false">fitex-farmers-market.appspot.com</string>
+  <string name="project_id" translatable="false">fitex-farmers-market</string>
+  <string name="google_api_key" translatable="false">AIzaSyCFyOWzu37Z_cxIk5DXMm7hu7pAD4Kk76U</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCFyOWzu37Z_cxIk5DXMm7hu7pAD4Kk76U</string>
+  <string name="google_app_id" translatable="false">1:64257175169:android:c7b1391273e67d3689e780</string>
+  <string name="default_web_client_id" translatable="false">64257175169-plrshngkhe973dbc8fg0s8fl2qtciscv.apps.googleusercontent.com</string>
+</resources>

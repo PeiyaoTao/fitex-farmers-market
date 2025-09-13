@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "64257175169",
+    "firebase_url": "https://fitex-farmers-market-default-rtdb.firebaseio.com",
+    "project_id": "fitex-farmers-market",
+    "storage_bucket": "fitex-farmers-market.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64257175169:android:c7b1391273e67d3689e780",
+        "android_client_info": {
+          "package_name": "com.team3.fitexfarmersmarket"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "64257175169-plrshngkhe973dbc8fg0s8fl2qtciscv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFyOWzu37Z_cxIk5DXMm7hu7pAD4Kk76U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "64257175169-plrshngkhe973dbc8fg0s8fl2qtciscv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "64257175169-r42bpiht3ungo4c0vj1p9obnhvlmf6ql.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.team3.fitexfarmersmarket"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

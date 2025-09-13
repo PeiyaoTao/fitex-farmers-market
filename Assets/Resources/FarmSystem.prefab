@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6988105695446314676
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6988105695446314678}
+  - component: {fileID: 6988105695446314679}
+  m_Layer: 0
+  m_Name: FarmSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6988105695446314678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6988105695446314676}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 466.70618, y: 1070.5696, z: -6.6370063}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6988105695446314679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6988105695446314676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8034cb5dcfc0f4f0b8a48208555b4f0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  plantPicker: {fileID: 0}
+  plantStatus: {fileID: 0}
+  plantConfirmHarvest: {fileID: 0}
+  selectedPlot:
+    plot: {fileID: 0}
+    attribute: {fileID: 0}
+    status: 0
+    currentCrop:
+      cropName: 
+      cropHarvested: 0
+      cropStage1: 0
+      cropStage2: 0
+      cropReadyToHarvest: 0
+      stepsToGrow: 0
+    stepsTracked: 0
+    fs: {fileID: 0}
+  cropTextures: {fileID: 2800000, guid: 49b0fd7a87a484e4995957b5de208521, type: 3}
+  cropSprites: []
+  emptyPlot: {fileID: -713323298, guid: 314cb26816dad3c4787a920e0225af2e, type: 3}
+  cropJsonFile: {fileID: 4900000, guid: 56c81a0a321be4f46a155cb08748a040, type: 3}
+  cropsInJson:
+    crops: []

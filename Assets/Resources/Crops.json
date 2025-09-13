@@ -1,0 +1,169 @@
+{
+    "crops": [
+        {
+            "cropName": "Carrot Thingy",
+            "unlockLevel": 0,
+            "cropStage1": 0,
+            "cropStage2": 2,
+            "cropReadyToHarvest": 4,
+            "cropHarvested": 6,
+            "stepsToGrow": 300,
+            "seedPrice": 0,
+            "harvestReward": 5
+        },
+        {
+            "cropName": "Bluebean",
+            "unlockLevel": 1,
+            "cropStage1": 104,
+            "cropStage2": 106,
+            "cropReadyToHarvest": 108,
+            "cropHarvested": 110,
+            "stepsToGrow": 500,
+            "seedPrice": 5,
+            "harvestReward": 10
+        },
+        {
+            "cropName": "Little Greens",
+            "unlockLevel": 2,
+            "cropStage1": 90,
+            "cropStage2": 92,
+            "cropReadyToHarvest": 94,
+            "cropHarvested": 96,
+            "stepsToGrow": 1000,
+            "seedPrice": 10,
+            "harvestReward": 20
+        },
+        {
+            "cropName": "Spicy Radish",
+            "unlockLevel": 3,
+            "cropStage1": 48,
+            "cropStage2": 50,
+            "cropReadyToHarvest": 52,
+            "cropHarvested": 54,
+            "stepsToGrow": 1000,
+            "seedPrice": 10,
+            "harvestReward": 20
+        },
+        {
+            "cropName": "Citrus Berry",
+            "unlockLevel": 4,
+            "cropStage1": 69,
+            "cropStage2": 71,
+            "cropReadyToHarvest": 73,
+            "cropHarvested": 75,
+            "stepsToGrow": 1000,
+            "seedPrice": 10,
+            "harvestReward": 20
+        },
+        {
+            "cropName": "Purple Lettuce",
+            "unlockLevel": 5,
+            "cropStage1": 21,
+            "cropStage2": 23,
+            "cropReadyToHarvest": 25,
+            "cropHarvested": 27,
+            "stepsToGrow": 2000,
+            "seedPrice": 20,
+            "harvestReward": 30
+        },
+        {
+            "cropName": "Leafy Spinach",
+            "unlockLevel": 6,
+            "cropStage1": 55,
+            "cropStage2": 57,
+            "cropReadyToHarvest": 59,
+            "cropHarvested": 61,
+            "stepsToGrow": 2000,
+            "seedPrice": 20,
+            "harvestReward": 30
+        },
+        {
+            "cropName": "Fluffy Clover",
+            "unlockLevel": 7,
+            "cropStage1": 62,
+            "cropStage2": 64,
+            "cropReadyToHarvest": 66,
+            "cropHarvested": 68,
+            "stepsToGrow": 2000,
+            "seedPrice": 20,
+            "harvestReward": 30
+        },
+        {
+            "cropName": "Snake Root",
+            "unlockLevel": 8,
+            "cropStage1": 34,
+            "cropStage2": 36,
+            "cropReadyToHarvest": 38,
+            "cropHarvested": 40,
+            "stepsToGrow": 3000,
+            "seedPrice": 30,
+            "harvestReward": 50
+        },
+        {
+            "cropName": "Squishy Pumpkin",
+            "unlockLevel": 9,
+            "cropStage1": 7,
+            "cropStage2": 9,
+            "cropReadyToHarvest": 11,
+            "cropHarvested": 13,
+            "stepsToGrow": 3000,
+            "seedPrice": 30,
+            "harvestReward": 50
+        },
+        {
+            "cropName": "Water Berry",
+            "unlockLevel": 10,
+            "cropStage1": 97,
+            "cropStage2": 99,
+            "cropReadyToHarvest": 101,
+            "cropHarvested": 103,
+            "stepsToGrow": 3000,
+            "seedPrice": 30,
+            "harvestReward": 50
+        },
+        {
+            "cropName": "Lilac Pea",
+            "unlockLevel": 11,
+            "cropStage1": 14,
+            "cropStage2": 16,
+            "cropReadyToHarvest": 18,
+            "cropHarvested": 20,
+            "stepsToGrow": 5000,
+            "seedPrice": 50,
+            "harvestReward": 70
+        },
+        {
+            "cropName": "Jumbo Greens",
+            "unlockLevel": 14,
+            "cropStage1": 83,
+            "cropStage2": 85,
+            "cropReadyToHarvest": 87,
+            "cropHarvested": 89,
+            "stepsToGrow": 5000,
+            "seedPrice": 50,
+            "harvestReward": 70
+        },
+        {
+            "cropName": "Ghost Fruit",
+            "unlockLevel": 17,
+            "cropStage1": 41,
+            "cropStage2": 43,
+            "cropReadyToHarvest": 45,
+            "cropHarvested": 47,
+            "stepsToGrow": 7000,
+            "seedPrice": 70,
+            "harvestReward": 100
+        },
+        {
+            "cropName": "Golden Fruit",
+            "unlockLevel": 20,
+            "cropStage1": 76,
+            "cropStage2": 78,
+            "cropReadyToHarvest": 80,
+            "cropHarvested": 82,
+            "stepsToGrow": 10000,
+            "seedPrice": 100,
+            "harvestReward": 150
+        }
+    ]
+}

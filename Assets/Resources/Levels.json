@@ -1,0 +1,193 @@
+{
+    "levels": [
+        {
+            "levelNumber": "Zero",
+            "lvlNum": 0,
+            "experienceToNext": 10,
+            "goldReward": 5,
+            "plotReward": "B2",
+            "cropUnlocked": "Carrot Thingy",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "One",
+            "lvlNum": 1,
+            "experienceToNext": 15,
+            "goldReward": 10,
+            "plotReward": "A3",
+            "cropUnlocked": "Bluebean",
+            "lvlUpMessage": "One small plant for man, one giant farm for mankind!"
+        },
+        {
+            "levelNumber": "Two",
+            "lvlNum": 2,
+            "experienceToNext": 20,
+            "goldReward": 10,
+            "plotReward": "C4",
+            "cropUnlocked": "Little Greens",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Three",
+            "lvlNum": 3,
+            "experienceToNext": 30,
+            "goldReward": 15,
+            "plotReward": "D1",
+            "cropUnlocked": "Spicy Radish",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Four",
+            "lvlNum": 4,
+            "experienceToNext": 50,
+            "goldReward": 25,
+            "plotReward": "D3",
+            "cropUnlocked": "Citrus Berry",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Five",
+            "lvlNum": 5,
+            "experienceToNext": 75,
+            "goldReward": 35,
+            "plotReward": "B4",
+            "cropUnlocked": "Purple Lettuce",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Six",
+            "lvlNum": 6,
+            "experienceToNext": 100,
+            "goldReward": 50,
+            "plotReward": "A1",
+            "cropUnlocked": "Leafy Spinach",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Seven",
+            "lvlNum": 7,
+            "experienceToNext": 150,
+            "goldReward": 75,
+            "plotReward": "",
+            "cropUnlocked": "Fluffy Clover",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Eight",
+            "lvlNum": 8,
+            "experienceToNext": 250,
+            "goldReward": 100,
+            "plotReward": "C1",
+            "cropUnlocked": "Snake Root",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Nine",
+            "lvlNum": 9,
+            "experienceToNext": 350,
+            "goldReward": 150,
+            "plotReward": "",
+            "cropUnlocked": "Squishy Pumpkin",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Ten",
+            "lvlNum": 10,
+            "experienceToNext": 500,
+            "goldReward": 200,
+            "plotReward": "C2",
+            "cropUnlocked": "Water Berry",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Eleven",
+            "lvlNum": 11,
+            "experienceToNext": 650,
+            "goldReward": 250,
+            "plotReward": "",
+            "cropUnlocked": "Lilac Pea",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Twelve",
+            "lvlNum": 12,
+            "experienceToNext": 800,
+            "goldReward": 300,
+            "plotReward": "",
+            "cropUnlocked": "",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Thirteen",
+            "lvlNum": 13,
+            "experienceToNext": 950,
+            "goldReward": 350,
+            "plotReward": "",
+            "cropUnlocked": "",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Fourteen",
+            "lvlNum": 14,
+            "experienceToNext": 1100,
+            "goldReward": 400,
+            "plotReward": "",
+            "cropUnlocked": "Jumbo Greens",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Fifteen",
+            "lvlNum": 15,
+            "experienceToNext": 1250,
+            "goldReward": 450,
+            "plotReward": "A4",
+            "cropUnlocked": "",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Sixteen",
+            "lvlNum": 16,
+            "experienceToNext": 1500,
+            "goldReward": 500,
+            "plotReward": "",
+            "cropUnlocked": "",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Seventeen",
+            "lvlNum": 17,
+            "experienceToNext": 2000,
+            "goldReward": 550,
+            "plotReward": "",
+            "cropUnlocked": "Ghost Fruit",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Eighteen",
+            "lvlNum": 18,
+            "experienceToNext": 2500,
+            "goldReward": 600,
+            "plotReward": "",
+            "cropUnlocked": "",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Nineteen",
+            "lvlNum": 19,
+            "experienceToNext": 3000,
+            "goldReward": 650,
+            "plotReward": "",
+            "cropUnlocked": "",
+            "lvlUpMessage": ""
+        },
+        {
+            "levelNumber": "Twenty",
+            "lvlNum": 20,
+            "experienceToNext": 100000,
+            "goldReward": 700,
+            "plotReward": "B3",
+            "cropUnlocked": "Golden Fruit",
+            "lvlUpMessage": "Wow, level 20! ...Did you really walk this much...? Or did you edit the database?"
+        }
+    ]
+}

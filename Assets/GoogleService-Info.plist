@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>64257175169-r42bpiht3ungo4c0vj1p9obnhvlmf6ql.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.64257175169-r42bpiht3ungo4c0vj1p9obnhvlmf6ql</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCWtyRp3TyiyBEN47Kbj7NUePwXj176-6k</string>
+	<key>GCM_SENDER_ID</key>
+	<string>64257175169</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.team3.fitexfarmersmarket</string>
+	<key>PROJECT_ID</key>
+	<string>fitex-farmers-market</string>
+	<key>STORAGE_BUCKET</key>
+	<string>fitex-farmers-market.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:64257175169:ios:8029d1da63d9d4b389e780</string>
+	<key>DATABASE_URL</key>
+	<string>https://fitex-farmers-market-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
